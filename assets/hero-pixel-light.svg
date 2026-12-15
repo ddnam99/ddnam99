@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184" role="img" aria-label="Nam Duong Duc - Backend &amp; Blockchain Developer - I'm a Bug Creator">
+  <style>
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes floatSteam {
+      0% { transform: translateY(0px); opacity: 0.75; }
+      50% { transform: translateY(-4px); opacity: 0.35; }
+      100% { transform: translateY(-8px); opacity: 0; }
+    }
+    @keyframes spawnCrawl {
+      0% { transform: translateX(252px); opacity: 1; }
+      82% { transform: translateX(772px); opacity: 1; }
+      90% { transform: translateX(796px); opacity: 0; }
+      92% { transform: translateX(228px); opacity: 0; }
+      100% { transform: translateX(252px); opacity: 1; }
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.95; }
+    }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .steam1 { animation: floatSteam 2.2s ease-out infinite; }
+    .steam2 { animation: floatSteam 2.2s ease-out 1.1s infinite; }
+    .bug-walk { transform: translateX(252px); animation: spawnCrawl 8.5s linear infinite; }
+    .bug-bob { animation: bob 0.32s steps(2) infinite; }
+    .tw1 { animation: twinkle 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Retro Pixel CRT Workstation (Left, sits flush on y=166 horizon) -->
+  <g transform="translate(0, 20)" shape-rendering="crispEdges">
+    <rect x="28" y="34" width="114" height="82" fill="#d4d4d8" />
+    <rect x="32" y="30" width="106" height="4" fill="#e4e4e7" />
+    <rect x="28" y="34" width="4" height="78" fill="#e4e4e7" />
+    <rect x="138" y="34" width="4" height="82" fill="#a1a1aa" />
+    <rect x="28" y="112" width="114" height="4" fill="#a1a1aa" />
+
+    <!-- CRT Screen -->
+    <rect x="38" y="40" width="94" height="64" fill="#18181b" />
+    <rect x="46" y="49" width="26" height="4" fill="#a855f7" />
+    <rect x="76" y="49" width="22" height="4" fill="#06b6d4" />
+    <rect x="46" y="59" width="44" height="4" fill="#10b981" />
+    <rect x="46" y="69" width="20" height="4" fill="#06b6d4" />
+    <rect x="70" y="69" width="34" height="4" fill="#a855f7" />
+    <rect x="46" y="79" width="30" height="4" fill="#ec4899" />
+    <rect x="46" y="90" width="8" height="4" fill="#10b981" />
+    <rect x="58" y="90" width="6" height="6" fill="#10b981" class="cursor" />
+
+    <!-- Power LED -->
+    <rect x="122" y="107" width="4" height="3" fill="#10b981" />
+
+    <!-- Stand & Keyboard -->
+    <rect x="70" y="116" width="30" height="8" fill="#a1a1aa" />
+    <rect x="52" y="124" width="66" height="6" fill="#d4d4d8" />
+    <rect x="24" y="134" width="122" height="10" fill="#d4d4d8" />
+    <rect x="28" y="136" width="114" height="4" fill="#e4e4e7" />
+    <rect x="24" y="142" width="122" height="4" fill="#a1a1aa" />
+    <rect x="32" y="136" width="6" height="4" fill="#18181b" />
+    <rect x="42" y="136" width="6" height="4" fill="#18181b" />
+    <rect x="52" y="136" width="6" height="4" fill="#18181b" />
+    <rect x="62" y="136" width="32" height="4" fill="#18181b" />
+    <rect x="98" y="136" width="6" height="4" fill="#18181b" />
+    <rect x="108" y="136" width="6" height="4" fill="#18181b" />
+    <rect x="118" y="136" width="14" height="4" fill="#18181b" />
+
+    <!-- Pixel Coffee Mug -->
+    <rect x="158" y="124" width="20" height="22" fill="#d97706" />
+    <rect x="158" y="124" width="6" height="22" fill="#f59e0b" />
+    <rect x="178" y="128" width="4" height="12" fill="#d97706" />
+    <rect x="162" y="114" width="3" height="6" fill="#71717a" class="steam1" />
+    <rect x="170" y="112" width="3" height="6" fill="#71717a" class="steam2" />
+
+    <!-- Pixel Sparkle -->
+    <g class="tw1">
+      <rect x="162" y="42" width="3" height="9" fill="#06b6d4" />
+      <rect x="159" y="45" width="9" height="3" fill="#06b6d4" />
+    </g>
+  </g>
+
+  <!-- namdd.dev signature 3 dots (top-right) -->
+  <circle cx="776" cy="28" r="4" fill="#a855f7" />
+  <circle cx="792" cy="28" r="4" fill="#ec4899" />
+  <circle cx="808" cy="28" r="4" fill="#06b6d4" />
+
+  <!-- Identity Typography (Right, clean margin above bug lane) -->
+  <text x="236" y="34" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="1.4">DDNAM99 · BACKEND &amp; WEB3</text>
+  <text x="236" y="74" fill="#18181b" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.0">Nam Duong Duc</text>
+  <text x="236" y="101" fill="#52525b" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Backend &amp; Blockchain Developer · 5+ years</text>
+  <text x="236" y="126" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5">
+    <tspan fill="#71717a">&gt; </tspan>
+    <tspan fill="#db2777" font-weight="700">I'm a Bug Creator</tspan>
+  </text>
+
+  <!-- Pixel Horizon Line (840px full width) -->
+  <rect x="12" y="166" width="816" height="2" fill="#e4e4e7" shape-rendering="crispEdges" />
+
+  <!-- Animated Crawling Pixel Bug (y=144..166, clear of y=126 text) -->
+  <g class="bug-walk" shape-rendering="crispEdges">
+    <g class="bug-bob" transform="translate(0, 144)">
+      <rect x="20" y="0" width="3" height="3" fill="#9333ea" />
+      <rect x="23" y="3" width="3" height="3" fill="#9333ea" />
+      <rect x="18" y="6" width="6" height="9" fill="#9d174d" />
+      <rect x="21" y="8" width="2" height="2" fill="#ffffff" />
+      <rect x="3" y="4" width="15" height="12" fill="#db2777" />
+      <rect x="6" y="4" width="9" height="3" fill="#f472b6" />
+      <rect x="0" y="7" width="3" height="9" fill="#9d174d" />
+      <rect x="6" y="9" width="3" height="3" fill="#9d174d" />
+      <rect x="12" y="8" width="3" height="3" fill="#9d174d" />
+      <rect x="3" y="16" width="3" height="6" fill="#9333ea" />
+      <rect x="9" y="16" width="3" height="6" fill="#9333ea" />
+      <rect x="15" y="16" width="3" height="6" fill="#9333ea" />
+    </g>
+  </g>
+</svg>

@@ -1,17 +1,31 @@
-<h1 align="center">Hi 👋, I'm Nam Duong Duc</h1>
-<h3 align="center">Backend/Blockchain Developer</h3>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-pixel-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-pixel-light.svg" />
+    <img
+      src="assets/hero-pixel-dark.svg"
+      alt="Nam Duong Duc — Backend & Blockchain Developer | I'm a Bug Creator"
+      width="100%"
+    />
+  </picture>
 
-- 📫 How to reach me **contact@namdd.dev**
+  <p>
+    <a href="https://namdd.dev"><code>namdd.dev</code></a>
+    &nbsp;·&nbsp;
+    <a href="mailto:contact@namdd.dev"><code>contact@namdd.dev</code></a>
+    &nbsp;·&nbsp;
+    <a href="https://www.buymeacoffee.com/ddnam99"><code>buy me a coffee</code></a>
+  </p>
 
-- ⚡ Fun fact **I'm a Bug Creator**
+  <br />
 
-<p align="center">
-    <img align="center"
-        src="https://wakatime-proxy.namdd.workers.dev/api/wakatime-card"
-        alt="ddnam99"/>
-</p>
-
-<h3 align="left">Support:</h3>
-<p><a href="https://www.buymeacoffee.com/ddnam99"> <img align="left"
-            src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210"
-            alt="ddnam99" /></a></p><br><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/wakatime-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/wakatime-light.svg" />
+    <img
+      src="assets/wakatime-dark.svg"
+      alt="Wakatime Coding Activity — Top 10 Languages"
+      width="100%"
+    />
+  </picture>
+</div>
