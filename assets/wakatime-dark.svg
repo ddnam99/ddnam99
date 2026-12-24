@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 604" width="840" height="604" role="img" aria-label="Wakatime Coding Activity — ~11,543 hrs since Dec 2019, Top language TypeScript">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 604" width="840" height="604" role="img" aria-label="Wakatime Coding Activity — ~11,552 hrs since Dec 2019, Top language TypeScript">
   <!-- 3 KPI Stat Cards -->
   <g transform="translate(0, 0)">
     <rect x="0.5" y="0.5" width="267" height="125" rx="16" fill="#1a1a1a" stroke="#27272a" stroke-width="1" />
     <text x="26" y="34" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.8">TOTAL CODING TIME</text>
-    <text x="26" y="76" fill="#ffffff" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">~11,543 hrs</text>
+    <text x="26" y="76" fill="#ffffff" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.6">~11,552 hrs</text>
     <text x="26" y="102" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">since Dec 2019</text>
   </g>
   <g transform="translate(286, 0)">
     <rect x="0.5" y="0.5" width="267" height="125" rx="16" fill="#1a1a1a" stroke="#27272a" stroke-width="1" />
     <text x="26" y="34" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="0.8">DAILY AVERAGE</text>
-    <text x="26" y="76" fill="#ffffff" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">5 hrs 16 mins</text>
+    <text x="26" y="76" fill="#ffffff" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">5 hrs 17 mins</text>
     <text x="26" y="102" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">per day</text>
   </g>
   <g transform="translate(572, 0)">
@@ -27,28 +27,28 @@
     <g transform="translate(0, 230)">
       <text x="52" y="18" text-anchor="end" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">1.</text>
       <text x="68" y="13" fill="#ffffff" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">TypeScript</text>
-      <text x="68" y="27" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">3,708 hrs</text>
+      <text x="68" y="27" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">3,712 hrs</text>
       <rect x="248" y="4" width="490" height="20" rx="6" fill="#262626" />
-      <rect x="248" y="4" width="157.4" height="20" rx="6" fill="#3178c6" />
-      <rect x="248" y="4" width="157.4" height="10" rx="6" fill="#ffffff" opacity="0.22" />
+      <rect x="248" y="4" width="157.5" height="20" rx="6" fill="#3178c6" />
+      <rect x="248" y="4" width="157.5" height="10" rx="6" fill="#ffffff" opacity="0.22" />
       <text x="808" y="18" text-anchor="end" fill="#ffffff" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">32.1%</text>
     </g>
     <g transform="translate(0, 265)">
       <text x="52" y="18" text-anchor="end" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">2.</text>
       <text x="68" y="13" fill="#ffffff" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Other</text>
-      <text x="68" y="27" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">3,618 hrs</text>
+      <text x="68" y="27" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">3,622 hrs</text>
       <rect x="248" y="4" width="490" height="20" rx="6" fill="#262626" />
-      <rect x="248" y="4" width="153.6" height="20" rx="6" fill="#71717a" />
-      <rect x="248" y="4" width="153.6" height="10" rx="6" fill="#ffffff" opacity="0.22" />
+      <rect x="248" y="4" width="153.7" height="20" rx="6" fill="#71717a" />
+      <rect x="248" y="4" width="153.7" height="10" rx="6" fill="#ffffff" opacity="0.22" />
       <text x="808" y="18" text-anchor="end" fill="#ffffff" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">31.4%</text>
     </g>
     <g transform="translate(0, 300)">
       <text x="52" y="18" text-anchor="end" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">3.</text>
       <text x="68" y="13" fill="#ffffff" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">sh</text>
-      <text x="68" y="27" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">971 hrs</text>
+      <text x="68" y="27" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">972 hrs</text>
       <rect x="248" y="4" width="490" height="20" rx="6" fill="#262626" />
-      <rect x="248" y="4" width="41.3" height="20" rx="6" fill="#89e051" />
-      <rect x="248" y="4" width="41.3" height="10" rx="6" fill="#ffffff" opacity="0.22" />
+      <rect x="248" y="4" width="41.2" height="20" rx="6" fill="#89e051" />
+      <rect x="248" y="4" width="41.2" height="10" rx="6" fill="#ffffff" opacity="0.22" />
       <text x="808" y="18" text-anchor="end" fill="#ffffff" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">8.4%</text>
     </g>
     <g transform="translate(0, 335)">
@@ -99,7 +99,7 @@
     <g transform="translate(0, 510)">
       <text x="52" y="18" text-anchor="end" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">9.</text>
       <text x="68" y="13" fill="#ffffff" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Bash</text>
-      <text x="68" y="27" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">197 hrs</text>
+      <text x="68" y="27" fill="#71717a" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">198 hrs</text>
       <rect x="248" y="4" width="490" height="20" rx="6" fill="#262626" />
       <rect x="248" y="4" width="8.4" height="20" rx="6" fill="#89e051" />
       <rect x="248" y="4" width="8.4" height="10" rx="6" fill="#ffffff" opacity="0.22" />
